@@ -1,16 +1,14 @@
-## Hi there 👋
+🎓 First-year CS student just stepping into the world of tech and open source.
 
-<!--
-**niyatisharma100307-crypto/niyatisharma100307-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌍 Open Source Contributor — GSSoC & SSoC participant, learning how real 
+projects work by actually contributing to them.
 
-Here are some ideas to get you started:
+🏆 Google Ambassador — representing and growing the developer community on campus.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 I love to learn and explore. I may not know everything yet — but I show up, 
+figure things out, and never stop asking questions.
+
+🌱 Currently learning the basics and building my foundation step by step.
+
+📌 Currently: Making my first open source contributions and figuring out 
+how all of this works — one day at a time 🚀
